@@ -1,0 +1,20 @@
+{
+  "name": "smart-content-strategy-builder",
+  "version": "1.0.0",
+  "description": "A SaaS platform for building smart content strategies with AI-powered insights",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": ["saas", "content", "strategy", "ai", "marketing"],
+  "author": "Smart Content Strategy Builder",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
